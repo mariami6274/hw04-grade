@@ -21,4 +21,3 @@ Very good!
 | 91 | A | passed | Excellent work! |
 | 100 | A | passed | Excellent work! |
 
-```
