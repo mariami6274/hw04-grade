@@ -9,6 +9,7 @@ Very good!
 |-------|-------|--------|---------|
 | 87 | B | passed | Very good! |
 
+```
 
 ## Test results
 
