@@ -1,5 +1,5 @@
 ## node grade.js   
-
+```
 Score: 87
 Grade: B
 Result: passed
@@ -20,3 +20,5 @@ Very good!
 | 87 | B | passed | Very good! |
 | 91 | A | passed | Excellent work! |
 | 100 | A | passed | Excellent work! |
+
+```
