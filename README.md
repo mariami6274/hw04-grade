@@ -8,7 +8,7 @@ Very good!
 | Score | Grade | Result | Message |
 |-------|-------|--------|---------|
 | 87 | B | passed | Very good! |
-```
+
 
 ## Test results
 
